@@ -1,0 +1,8 @@
+/build-waves
+/build-waves.exe
+*.test
+coverage.out
+.env*
+.DS_Store
+.idea/
+.vscode/

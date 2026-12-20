@@ -1,0 +1,10 @@
+{
+  "needs": {
+    "lint": [],
+    "test": [],
+    "ship": [
+      "test",
+      "lint"
+    ]
+  }
+}
